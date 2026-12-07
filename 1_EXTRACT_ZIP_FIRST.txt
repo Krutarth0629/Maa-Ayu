@@ -1,0 +1,21 @@
+IMPORTANT: EXTRACT THIS ZIP BEFORE RUNNING SETUP!
+==================================================
+
+If you double-click SETUP_ON_FATHER_PC.bat directly inside the ZIP window,
+Windows will only open that single script without the bundled Python runtime
+or hospital database, which causes "Error 9009 / Python was not found".
+
+CORRECT STEPS (Windows 7 / 10 / 11):
+1. Right-click "Ayurvedic_Hospital_For_Dad.zip"
+2. Click "Extract All..." (or "Extract Here" if using WinRAR / 7-Zip)
+3. Open the extracted "Ayurvedic_Hospital_App" folder
+4. Double-click "SETUP_ON_FATHER_PC.bat"
+
+That's it! It works 100% offline on Windows 7, 10, and 11 (Python 3.8.10 is
+already bundled inside the "runtime" folder), creates a "Hospital Management"
+icon on your Desktop, and launches the app.
+
+Default Demo Login:
+- Admin / Super Admin PIN: 1234
+- Doctor PIN: 1111
+- Reception / Staff PIN: 2222
